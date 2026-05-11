@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Bahan Ajar</title>
+
+    <link rel="stylesheet" href="css/stock.css">
+</head>
+<body>
+
+    <div class="stok-container">
+
+        <h1>Informasi Stok Bahan Ajar</h1>
+
+        <input type="text" id="namaBarang" placeholder="Nama Barang">
+
+        <input type="number" id="stokBarang" placeholder="Jumlah Stok">
+
+        <button class="btn" onclick="tambahStock()">Tambah Stock</button>
+
+        <table border="1" width="100%" cellspacing="0">
+
+        <thead>
+        <tr>
+            <th>Cover</th>
+            <th>Kode Barang</th>
+            <th>Nama Barang</th>
+            <th>Jenis</th>
+            <th>Edisi</th>
+            <th>Stok</th>
+        </tr>
+        </thead>
+
+        <tbody id="tabelStok"></tbody>
+
+    </table>
+
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

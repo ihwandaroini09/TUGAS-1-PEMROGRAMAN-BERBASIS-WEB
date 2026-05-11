@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard SITTA</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <div class="container-dashboard">
+
+        <!-- SIDEBAR -->
+        <div class="sidebar">
+
+            <h2 class="logo">SITTA UT</h2>
+
+            <ul>
+
+                <li>
+                    <a href="dashboard.html">🏠 Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="stock.html">📚 Informasi Bahan Ajar</a>
+                </li>
+
+                <li>
+                    <a href="tracking.html">🚚 Tracking Pengiriman</a>
+                </li>
+                <!-- DROPDOWN -->
+                 <li>
+
+                    <button class="dropdown-btn"
+                       onclick="toggleLaporan()">
+
+                        📄 Laporan ▼
+
+                    </button>
+
+                    <ul id="menuLaporan"
+                        class="dropdown-container">
+
+                        <li>
+                            <a href="#">
+                                 Monitoring Progress DO
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="#">
+                                Rekap Bahan Ajar
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </li>
+
+                <li>
+                    <a href="#">📁 Histori Transaksi</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+
+            <!-- TOPBAR -->
+            <div class="topbar">
+
+                <h1 id="greeting">Selamat Datang</h1>
+
+                <div class="user-box">
+                    👤 Admin SITTA
+                </div>
+
+            </div>
+
+            <!-- CARD -->
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Total Pengiriman</h3>
+                    <p>125</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Bahan Ajar</h3>
+                    <p>520</p>
+                </div>
+
+                <div class="card">
+                    <h3>Pending</h3>
+                    <p>18</p>
+                </div>
+
+            </div>
+
+            <!-- TABLE -->
+            <div class="dashboard-table">
+
+                <h2>Aktivitas Terbaru</h2>
+
+                <table>
+
+                    <tr>
+                        <th>No DO</th>
+                        <th>Nama</th>
+                        <th>Status</th>
+                    </tr>
+
+                    <tr>
+                        <td>2023001234</td>
+                        <td>Rina Wulandari</td>
+                        <td>Dalam Perjalanan</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
